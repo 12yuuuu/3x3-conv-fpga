@@ -1,0 +1,8 @@
+
+Assembly summary (instruction counts inside each function)
+noopt  cpu_conv2d               vmulss=1  vaddss=1  vmulps=0  vaddps=0  vdpps=0  call_dot3=0  stack_loads=21
+noopt  cpu_conv2d_vectorized    vmulss=0  vaddss=2  vmulps=0  vaddps=0  vdpps=0  call_dot3=3  stack_loads=24
+-O2    cpu_conv2d               vmulss=1  vaddss=1  vmulps=0  vaddps=0  vdpps=0  call_dot3=0  stack_loads=0
+-O2    cpu_conv2d_vectorized    vmulss=0  vaddss=2  vmulps=0  vaddps=0  vdpps=3  call_dot3=0  stack_loads=0
+-O3    cpu_conv2d               vmulss=9  vaddss=9  vmulps=0  vaddps=0  vdpps=0  call_dot3=0  stack_loads=0
+-O3    cpu_conv2d_vectorized    vmulss=0  vaddss=2  vmulps=0  vaddps=0  vdpps=3  call_dot3=0  stack_loads=0

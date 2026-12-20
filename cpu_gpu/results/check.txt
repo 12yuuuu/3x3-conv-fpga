@@ -1,0 +1,1 @@
+Check: multithreaded output images are identical to the single-thread ones

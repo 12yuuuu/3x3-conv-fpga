@@ -1,0 +1,4 @@
+case,ops,bytes,ops_per_byte,assumption
+"CPU/GPU, 64 filters, 32-bit data",1088,260,4.1846,"each input pixel read once (4 B), 64 outputs written once (4 B each)"
+"FPGA module, 8-bit data",17,2,8.5,"1 B in, 1 B out per output pixel"
+"FPGA, 64 filters share one input",1088,65,16.7385,"1 B in shared, 64 B out"

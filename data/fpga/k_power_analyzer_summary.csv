@@ -1,0 +1,18 @@
+item,value,unit,note
+total on-chip power,4.297,W,
+total dynamic,2.331,W,"mostly I/O, transceivers, misc (not the module)"
+static before savings,3.777,W,
+static power savings,-1.606,W,
+SmartVID savings,-0.205,W,
+block type: Clock,0.59,mW,
+block type: DSP,15,mW,dominated by unused blocks
+block type: IO,1236,mW,
+block type: Logic,0.415,mW,
+block type: Misc,740,mW,
+block type: RAM,81,mW,dominated by unused blocks
+block type: Transceiver,260,mW,
+module hierarchy: top level,0.975,mW,
+module hierarchy: u_dsp,0.247,mW,
+module hierarchy: line buffer (M20K),0.272,mW,
+rest of chip (4.297 W - 1.494 mW),4.296,W,counted once in the full-device estimate
+alternative: clock power linear per copy,184.5,W,395 GOPS/W; not used for Table 1

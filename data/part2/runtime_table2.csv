@@ -1,0 +1,45 @@
+implementation,filters,runtime_ms_avg_of_20_runs,operations,GOPS,in_report_Table_2
+GPU,1,0.0151,4456448,295.129,yes
+GPU,4,0.0386,17825792,461.808,yes
+GPU,16,0.1295,71303168,550.604,yes
+GPU,64,0.4938,285212672,577.587,yes
+"CPU basic, no opt, 1 thread",1,6.256,4456448,0.712,yes
+"CPU basic, no opt, 1 thread",4,24.27,17825792,0.734,yes
+"CPU basic, no opt, 1 thread",16,97.11,71303168,0.734,yes
+"CPU basic, no opt, 1 thread",64,388.4,285212672,0.734,yes
+"CPU vectorized, no opt, 1 thread",1,3.214,4456448,1.387,yes
+"CPU vectorized, no opt, 1 thread",4,12.9,17825792,1.382,yes
+"CPU vectorized, no opt, 1 thread",16,51.66,71303168,1.380,yes
+"CPU vectorized, no opt, 1 thread",64,209.4,285212672,1.362,yes
+"CPU basic, O2, 1 thread",1,0.963,4456448,4.628,yes
+"CPU basic, O2, 1 thread",4,3.852,17825792,4.628,yes
+"CPU basic, O2, 1 thread",16,15.49,71303168,4.603,yes
+"CPU basic, O2, 1 thread",64,61.99,285212672,4.601,yes
+"CPU vectorized, O2, 1 thread",1,0.845,4456448,5.274,yes
+"CPU vectorized, O2, 1 thread",4,3.379,17825792,5.275,yes
+"CPU vectorized, O2, 1 thread",16,13.48,71303168,5.290,yes
+"CPU vectorized, O2, 1 thread",64,53.89,285212672,5.292,yes
+"CPU basic, O3, 1 thread",1,0.531,4456448,8.393,yes
+"CPU basic, O3, 1 thread",4,2.28,17825792,7.818,yes
+"CPU basic, O3, 1 thread",16,8.428,71303168,8.460,yes
+"CPU basic, O3, 1 thread",64,33.73,285212672,8.456,yes
+"CPU vectorized, O3, 1 thread",1,0.85,4456448,5.243,yes
+"CPU vectorized, O3, 1 thread",4,3.388,17825792,5.261,yes
+"CPU vectorized, O3, 1 thread",16,13.49,71303168,5.286,yes
+"CPU vectorized, O3, 1 thread",64,54.52,285212672,5.231,yes
+"CPU basic, O3, multithreaded (best of 4)",1,0.901,4456448,4.946,yes
+"CPU basic, O3, multithreaded (best of 4)",4,0.945,17825792,18.863,yes
+"CPU basic, O3, multithreaded (best of 4)",16,1.302,71303168,54.764,yes
+"CPU basic, O3, multithreaded (best of 4)",64,5.141,285212672,55.478,yes
+"CPU vectorized, O3, multithreaded (best of 4)",1,1.876,4456448,2.376,yes
+"CPU vectorized, O3, multithreaded (best of 4)",4,2.33,17825792,7.651,yes
+"CPU vectorized, O3, multithreaded (best of 4)",16,2.487,71303168,28.670,yes
+"CPU vectorized, O3, multithreaded (best of 4)",64,6.489,285212672,43.953,yes
+"CPU basic, O3, multithreaded (first run)",1,0.906,4456448,4.919,no (superseded)
+"CPU basic, O3, multithreaded (first run)",4,0.945,17825792,18.863,no (superseded)
+"CPU basic, O3, multithreaded (first run)",16,1.306,71303168,54.597,no (superseded)
+"CPU basic, O3, multithreaded (first run)",64,5.144,285212672,55.446,no (superseded)
+"CPU vectorized, O3, multithreaded (first run)",1,1.892,4456448,2.355,no (superseded)
+"CPU vectorized, O3, multithreaded (first run)",4,3.125,17825792,5.704,no (superseded)
+"CPU vectorized, O3, multithreaded (first run)",16,8.516,71303168,8.373,no (superseded)
+"CPU vectorized, O3, multithreaded (first run)",64,8.184,285212672,34.850,no (superseded)

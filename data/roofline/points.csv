@@ -1,0 +1,4 @@
+device,operational_intensity_ops_per_byte,throughput_GOPS,kind,bandwidth_roof_at_this_OI_GOPS,fraction_of_bandwidth_roof
+"CPU i7-11700 (64 filters, FP32)",4.1846,55.48,measured,209.2,0.2652
+"GPU RTX 3070 (64 filters, INT32)",4.1846,577.5,measured,1874.7,0.308
+"FPGA version K (8-bit, one module per pixel stream)",8.5,72932,projected,,

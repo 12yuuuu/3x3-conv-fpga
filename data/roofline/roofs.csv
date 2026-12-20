@@ -1,0 +1,9 @@
+device,roof_type,value,unit,estimated,source
+CPU i7-11700,memory bandwidth,50,GB/s,no,"Intel spec sheet (DDR4-3200, 2 channels)"
+CPU i7-11700,compute peak FP32,1126.4,GOPS,yes,8 cores x 2 FMA x 8 lanes x 2 x 4.4 GHz (assumed all-core clock)
+GPU RTX 3070,memory bandwidth,448,GB/s,no,NVIDIA spec (GDDR6)
+GPU RTX 3070,compute peak INT32,10156.800000000001,GOPS,yes,46 SMs x 64 INT32 lanes x 2 (IMAD) x 1.725 GHz
+FPGA version K,projected compute (full device),72932,GOPS,projected,"4,510 copies x 16.171 GOPS"
+FPGA version K,"I/O needed, each copy reads its own input",8580.2,GB/s,derived,"72,932 GOPS / 8.5 ops/B"
+FPGA version K,"I/O needed, 64 filters share one input read",4357.2,GB/s,derived,"72,932 GOPS / 16.74 ops/B"
+DDR4-3200 channel,memory bandwidth,25.6,GB/s,no,for scale: FPGA I/O need = 170-335 channels

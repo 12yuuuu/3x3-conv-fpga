@@ -1,0 +1,14 @@
+host: ug51    date: Wed Oct 28 17:22:42 EDT 2026
+CPU(s):                                  16
+Model name:                              11th Gen Intel(R) Core(TM) i7-11700 @ 2.50GHz
+Thread(s) per core:                      2
+Core(s) per socket:                      8
+Socket(s):                               1
+CPU(s) scaling MHz:                      55%
+CPU max MHz:                             4900.0000
+name, driver_version, power.limit [W], clocks.max.sm [MHz]
+NVIDIA GeForce RTX 3070, 535.309.01, 220.00 W, 2100 MHz
+g++ (Debian 12.2.0-14+deb12u1) 12.2.0
+Build cuda_11.8.r11.8/compiler.31833905_0
+load average (1, 5, 15 min): 0.03 0.08 0.06
+OpenMP threads: not set -> all 16 hardware threads

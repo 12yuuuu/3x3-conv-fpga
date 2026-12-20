@@ -1,0 +1,35 @@
+Multithreaded -O3 runtimes in ms (load average now: 0.00 0.00 0.00)
+16 threads, run 1             N=1  basic    0.921  vect    3.315 |  N=4  basic    0.952  vect    2.338 |  N=16 basic    3.112  vect    2.487 |  N=64 basic    5.167  vect    6.799 |
+16 threads, run 2             N=1  basic    0.901  vect    1.876 |  N=4  basic    0.949  vect    2.462 |  N=16 basic    1.302  vect    2.702 |  N=64 basic    5.141  vect    6.489 |
+16 threads, run 3             N=1  basic    0.902  vect    3.168 |  N=4  basic    0.978  vect    2.330 |  N=16 basic    1.304  vect    5.121 |  N=64 basic    5.456  vect    6.511 |
+8 threads                     N=1  basic    0.588  vect    0.916 |  N=4  basic    0.597  vect    1.297 |  N=16 basic    1.200  vect    2.819 |  N=64 basic    5.118  vect   10.239 |
+1 thread (MT binary)          N=1  basic    0.533  vect    0.851 |
+16 thr, passive wait          N=1  basic    0.669  vect    0.941 |  N=4  basic    1.142  vect    1.405 |
+
+Inner loop of cpu_conv2d_vectorized_multithreaded (-O3, this machine's g++):
+.LFB9932:
+	vmovss	%xmm1, 24(%rsp)
+	vmovss	24(%rsp), %xmm1
+.L38:
+.L33:
+.L35:
+.L36:
+	vdpps	$113, (%rdi,%rax), %xmm5, %xmm2
+	vdpps	$113, (%rsi,%rax), %xmm6, %xmm3
+	vdpps	$113, (%rcx,%rax), %xmm7, %xmm1
+	vaddss	%xmm2, %xmm3, %xmm0
+	vaddss	%xmm1, %xmm0, %xmm0
+	vmovss	%xmm0, (%rdx,%rax)
+.L32:
+.L30:
+	vmovss	%xmm1, 44(%r14)
+.L47:
+.L27:
+
+Why g++ -O3 did not vectorize cpu_conv2d across output pixels (lines 42-59 of conv_cpu.cpp):
+conv_cpu.cpp:42:35: missed: couldn't vectorize loop
+conv_cpu.cpp:42:35: missed: not vectorized: multiple nested loops.
+conv_cpu.cpp:43:32: missed: couldn't vectorize loop
+conv_cpu.cpp:44:33: missed: couldn't vectorize loop
+conv_cpu.cpp:53:58: missed: not vectorized: no vectype for stmt: _123 = *_122;
+conv_cpu.cpp:58:96: missed: not vectorized: complicated access pattern.

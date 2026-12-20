@@ -1,0 +1,12 @@
+Runtime of simple convolution for 1 filter(s) averaged across 20 runs = 6.2563 ms
+Runtime of hand vectorized convolution for 1 filter(s) averaged accross 20 runs = 3.21361 ms
+------------------------
+Runtime of simple convolution for 4 filter(s) averaged across 20 runs = 24.2702 ms
+Runtime of hand vectorized convolution for 4 filter(s) averaged accross 20 runs = 12.9014 ms
+------------------------
+Runtime of simple convolution for 16 filter(s) averaged across 20 runs = 97.1103 ms
+Runtime of hand vectorized convolution for 16 filter(s) averaged accross 20 runs = 51.6626 ms
+------------------------
+Runtime of simple convolution for 64 filter(s) averaged across 20 runs = 388.423 ms
+Runtime of hand vectorized convolution for 64 filter(s) averaged accross 20 runs = 209.4 ms
+------------------------

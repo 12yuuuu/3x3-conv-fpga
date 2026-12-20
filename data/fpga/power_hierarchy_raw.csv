@@ -1,0 +1,83 @@
+version,hierarchy_node,sim_clock_MHz,power_W,used_in_result,note
+A,top level (current),5,1.550e-04,"yes, x10",50 MHz top prints 0.002 (rounded); includes the 3 inferred DSPs
+A,line_buf_a,50,2.360e-04,yes,
+A,line_buf_b,50,2.350e-04,yes,
+A,line_buf_a,5,6.630e-05,no,check only
+A,line_buf_b,5,6.590e-05,no,check only
+B,top level (current),5,1.100e-04,"yes, x10",
+B,line_buf_a,50,2.360e-04,yes,
+B,line_buf_b,50,2.380e-04,yes,
+B,u_dsp0,50,2.420e-04,yes,
+B,u_dsp1,50,1.920e-04,yes,
+B,u_mult_hi,50,8.230e-06,yes,
+B,u_mult_lo,50,1.980e-05,yes,
+C,top level (current),5,1.230e-04,"yes, x10",
+C,g_row_dsp[0].u_row,50,2.220e-04,yes,
+C,g_row_dsp[1].u_row,50,1.820e-04,yes,
+C,g_row_dsp[2].u_row,50,2.570e-04,yes,
+C,line_buf_a,50,2.360e-04,yes,
+C,line_buf_b,50,2.340e-04,yes,
+C,g_row_dsp[0].u_row,5,2.220e-05,no,linear
+C,g_row_dsp[1].u_row,5,1.860e-05,no,linear
+C,g_row_dsp[2].u_row,5,5.780e-05,no,not linear (holds the output adder chain)
+D,top level (current),5,1.080e-04,"yes, x10",
+D,u_dsp0,50,2.390e-04,yes,= 5 MHz x10
+D,u_dsp1,50,1.940e-04,yes,= 5 MHz x10
+D,line_buf_a,50,2.780e-04,yes,
+E,top level (current),5,1.220e-04,"yes, x10",
+E,u_dsp0,50,2.070e-04,yes,
+E,u_dsp1,50,2.610e-04,yes,
+E,u_mult_hi,50,1.850e-05,yes,
+E,u_mult_lo,50,2.780e-05,yes,
+E,line_buf_a,50,2.770e-04,yes,
+F,top level (current),5,1.180e-04,"yes, x10",rerun; first 5 MHz run (Medium confidence) rejected
+F,u_dsp0,50,2.150e-04,yes,
+F,u_dsp1,50,2.170e-04,yes,
+F,u_mult_hi,50,1.770e-05,yes,
+F,u_mult_lo,50,3.080e-05,yes,
+F,line buffer,50,2.760e-04,yes,
+F,u_dsp0,5,2.150e-05,no,= 50 MHz / 10
+F,u_dsp1,5,2.170e-05,no,= 50 MHz / 10
+F,line buffer,5,6.680e-05,no,M20K not linear
+G,top level (current),5,1.400e-04,"yes, x10",
+G,u_dsp0,50,2.350e-04,yes,
+G,u_dsp1,50,2.360e-04,yes,
+G,u_mult_hi,50,2.760e-05,yes,
+G,u_mult_lo,50,4.140e-05,yes,
+G,line buffer,50,2.790e-04,yes,
+G,u_dsp0,5,2.350e-05,no,
+G,u_dsp1,5,2.360e-05,no,
+G,u_mult_hi,5,5.260e-06,no,
+G,u_mult_lo,5,6.650e-06,no,
+G,line buffer,5,6.710e-05,no,
+H,top level (current),5,1.280e-04,"yes, x10",50 MHz top prints 0.001 (rounded)
+H,prod_tbl,50,2.690e-04,yes,
+H,line buffer,50,2.750e-04,yes,
+H,u_dsp,50,2.420e-04,yes,
+H,u_dsp,5,2.420e-05,no,
+H,line buffer,5,6.680e-05,no,
+H,prod_tbl,5,6.420e-05,no,M20K not linear
+I,top level (current),5,1.250e-04,"yes, x10",50 MHz top prints 0.001 (rounded)
+I,prod_tbl,50,2.500e-04,yes,
+I,line buffer,50,2.770e-04,yes,
+I,u_dsp,50,2.470e-04,yes,
+I,prod_tbl,5,6.220e-05,no,
+I,line buffer,5,6.690e-05,no,
+I,u_dsp,5,2.440e-05,no,
+J,top level (current),5,1.420e-04,"yes, x10",
+J,u_dsp,50,2.490e-04,yes,
+J,prod_tbl,50,2.480e-04,yes,
+J,line buffer,50,2.700e-04,yes,
+J,u_dsp,5,2.490e-05,no,
+J,prod_tbl,5,6.200e-05,no,
+J,line buffer,5,6.620e-05,no,
+K,top level (current),50,9.750e-04,yes,
+K,u_dsp,50,2.470e-04,yes,
+K,line buffer,50,2.720e-04,yes,
+L,top level (current),5,1.080e-04,"yes, x10",50 MHz top prints 0.001 (rounded)
+L,line buffer,50,2.750e-04,yes,
+L,line buffer,5,6.670e-05,no,
+M,top level (current),50,9.340e-04,yes,
+M,line buffer,50,2.760e-04,yes,M20K 2.43E-04 + counter 2.01E-05 + auto 1.26E-05
+M,top level (current),5,9.290e-05,no,linearity check (-0.5%)
+M,line buffer,5,6.580e-05,no,M20K not linear

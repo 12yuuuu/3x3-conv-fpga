@@ -1,0 +1,10 @@
+time_ns,stage,signal,value,meaning
+20760,S0,valid_s,01,"pixel accepted, first 3x3 window complete (col_cnt=2, row_cnt=2)"
+20780,S1,corner_s1 (C),44,x00+x02+x20+x22
+20780,S1,edge_tb_s1 (E),44,x01+x21
+20780,S1,edge_lr_s1 (M),45,x10+x12
+20780,S1,centre_s1 (P),44,x11
+20860,S5,dsp_sum,1243,"2a(C/2-256)+b(E-256)+c(M-256)+dP, edge filter a=b=c=-1, d=8"
+20880,S6,conv_sum,219,1243 + k_even (-1024)
+20900,S7,o_y,219,"o_valid=1, 7 cycles after 20,760 ns"
+20900,-,valid_s,ff,all 8 stages hold valid data

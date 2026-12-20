@@ -1,0 +1,14 @@
+setting,filters,basic_ms,vectorized_ms,note
+single-thread build,1,0.531,0.85,
+single-thread build,4,2.28,3.388,
+single-thread build,64,33.73,54.52,
+"16 threads (default), range of 4 runs",1,0.90-0.92,1.88-3.32,
+"16 threads (default), range of 4 runs",4,0.95-0.98,2.33-3.12,
+"16 threads (default), range of 4 runs",64,5.14-5.46,6.49-8.18,
+8 threads,1,0.588,0.916,
+8 threads,4,0.597,1.297,
+8 threads,64,5.118,10.24,
+1 thread (multithreaded binary),1,0.533,0.851,
+"16 threads, OMP_WAIT_POLICY=passive",1,0.669,0.941,
+"16 threads, OMP_WAIT_POLICY=passive",4,1.142,1.405,
+"16 threads (default), outlier",16,3.11,,"basic, one run; best 1.302"

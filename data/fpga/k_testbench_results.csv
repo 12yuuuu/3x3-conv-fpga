@@ -1,0 +1,13 @@
+test,image,filter,result,sim_end_time_ns,clock_period_ns
+1,01_delta_point (3x512),identity,PASSED,51838,20
+2,02_delta_line (3x512),identity,PASSED,51838,20
+3a,03_step (3x512),identity,PASSED,51838,20
+3b,03_step (3x512),edge,PASSED,51838,20
+4a,04_pixelchecker (3x512),identity,PASSED,51838,20
+4b,04_pixelchecker (3x512),edge,PASSED,51838,20
+5a,05_checker (50x512),identity,PASSED,534998,20
+5b,05_checker (50x512),edge,PASSED,534998,20
+6a,06_hinton_small (50x512),edge,PASSED,534998,20
+6b,06_hinton_small (50x512),sharpen,PASSED,534998,20
+7a,07_hinton (512x512),edge,PASSED,5284358,20
+7b,07_hinton (512x512),sharpen,PASSED,5284358,20

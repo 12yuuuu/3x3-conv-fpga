@@ -1,0 +1,7 @@
+optimization,function,vmulss,vaddss,vmulps_or_vaddps,vdpps,calls_to_dot3,stack_accesses
+none,basic,1,1,0,0,0,21
+none,vectorized,0,2,0,0 (3 inside dot3),3,24
+O2,basic,1,1,0,0,0,0
+O2,vectorized,0,2,0,3,0,0
+O3,basic,9,9,0,0,0,0
+O3,vectorized,0,2,0,3,0,0
